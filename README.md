@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/profile-banner-dark.svg">
-  <img src="images/profile-banner-light.svg" width="100%" alt="Affan Ahmed. I build Android apps and web systems. My degree as a commit graph with three project branches: Online Quiz System, My Weather and QuickScan. A flame marks FireShield, my final year project, before graduating in 2027.">
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-banner-dark.svg">
+  <img src="images/main-banner-light.svg" width="100%" alt="Affan Ahmed. I build Android apps and web systems. My degree as a commit graph with three project branches: Online Quiz System, My Weather and QuickScan. A flame marks FireShield, my final year project, before graduating in 2027. Below are screens from three Android apps: My Weather, QuickScan and FireShield.">
 </picture>
 
 I'm a software engineering student at The University of Lahore. I work on both sides of an app: the screens people touch, and the servers and databases behind them.
@@ -25,27 +25,33 @@ A web dashboard records each incident and sends alerts. The main parts are built
 - **Clear warnings:** a siren, a notification and a spoken message in English or Urdu.
 - **Connected to FireShield:** the app can send its alarm to the server, which alerts the sensor boards too.
 
-`Java` `CameraX` `ONNX Runtime` `Firebase`
-
 ### [Online Quiz System](https://ranaaffanahmed.github.io/online-quiz-system.html)
 
 A web app where teachers write timed quizzes, students take them, and scores are worked out automatically. Admins, teachers and students each see their own pages, and the correct answers are left out of the quiz page a student opens.
 
 `Python` `FastAPI` `MySQL` `JavaScript`
 
+### My Android apps
+
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://ranaaffanahmed.github.io/my-weather.html">My Weather</a></h3>
-      <p>An Android app that explains the forecast in plain words and tells you the best hours to run, play cricket or dry laundry.</p>
+    <td width="33%" valign="top">
+      <img src="images/app-my-weather.webp" width="100%" alt="My Weather showing rain with an umbrella warning">
+      <h4><a href="https://ranaaffanahmed.github.io/my-weather.html">My Weather</a></h4>
+      <p>Explains the forecast in plain words and tells you the best hours to run, play cricket or dry laundry.</p>
       <p><code>Java</code> <code>OpenWeather</code> <code>Open-Meteo</code></p>
-      <img src="images/weather-clear.webp" width="48%" alt="My Weather showing a clear sky"> <img src="images/weather-rain.webp" width="48%" alt="My Weather showing rain with an umbrella warning">
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://ranaaffanahmed.github.io/quickscan.html">QuickScan</a></h3>
-      <p>An Android QR and barcode scanner that shows where a link really goes and warns about suspicious ones before you open them.</p>
+    <td width="33%" valign="top">
+      <img src="images/app-quickscan.webp" width="100%" alt="QuickScan after creating a QR code">
+      <h4><a href="https://ranaaffanahmed.github.io/quickscan.html">QuickScan</a></h4>
+      <p>Scans QR codes and barcodes, shows where a link really goes and warns about suspicious ones.</p>
       <p><code>Java</code> <code>CameraX</code> <code>ML Kit</code> <code>Room</code></p>
-      <img src="images/quickscan-link.webp" width="48%" alt="QuickScan warning about a suspicious link"> <img src="images/quickscan-create.webp" width="48%" alt="QuickScan after creating a QR code">
+    </td>
+    <td width="33%" valign="top">
+      <img src="images/app-fireshield.webp" width="100%" alt="FireShield showing its evacuation steps">
+      <h4>FireShield</h4>
+      <p>Finds fire and smoke with the phone's camera, warns people and shows how to leave safely.</p>
+      <p><code>Java</code> <code>CameraX</code> <code>ONNX Runtime</code> <code>Firebase</code></p>
     </td>
   </tr>
 </table>
