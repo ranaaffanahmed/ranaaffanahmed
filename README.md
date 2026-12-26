@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg">
-  <img src="images/banner-light.svg" width="100%" alt="Affan Ahmed. I build Android apps and web systems. My degree as a commit graph with three project branches: Online Quiz System, My Weather and QuickScan. Graduating 2027.">
+  <source media="(prefers-color-scheme: dark)" srcset="images/profile-banner-dark.svg">
+  <img src="images/profile-banner-light.svg" width="100%" alt="Affan Ahmed. I build Android apps and web systems. My degree as a commit graph with three project branches: Online Quiz System, My Weather and QuickScan. A flame marks FireShield, my final year project, before graduating in 2027.">
 </picture>
 
 I'm a software engineering student at The University of Lahore. I work on both sides of an app: the screens people touch, and the servers and databases behind them.
@@ -8,6 +8,14 @@ I'm a software engineering student at The University of Lahore. I work on both s
 **[Portfolio](https://ranaaffanahmed.github.io)** &nbsp;&nbsp; **[Blog](https://afterthelab.dev)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/r-affanahmed/)**
 
 ## Projects
+
+### FireShield, my final year project
+
+A fire warning system that combines cameras with physical sensors. A YOLO vision model looks for fire and smoke in live video, while an ESP32-S3 board checks gas, heat, humidity and flame. The board decides on an alarm by itself, so a local warning doesn't depend on the network.
+
+A web dashboard records each incident and sends alerts. The main parts are built, and I'm now testing the hardware and the vision model. It's a student prototype, not a replacement for approved fire alarms.
+
+`Python` `YOLO` `Flask` `MySQL` `ESP32-S3` `TinyML`
 
 ### [Online Quiz System](https://ranaaffanahmed.github.io/online-quiz-system.html)
 
