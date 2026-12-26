@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-banner-dark.svg">
-  <img src="images/main-banner-light.svg" width="100%" alt="Affan Ahmed. I build Android apps and web systems. My degree as a commit graph with three project branches: Online Quiz System, My Weather and QuickScan. A flame marks FireShield, my final year project, before graduating in 2027. Below are screens from three Android apps: My Weather, QuickScan and FireShield.">
+  <source media="(prefers-color-scheme: dark)" srcset="images/banner-three-apps-dark.svg">
+  <img src="images/banner-three-apps-light.svg" width="100%" alt="Affan Ahmed. I build Android apps and web systems. My degree as a commit graph with three project branches: Online Quiz System, My Weather and QuickScan. A flame marks FireShield, my final year project, before graduating in 2027. Below are screens from three Android apps: My Weather, QuickScan and AI Based Fire and Smoke Detection.">
 </picture>
 
 I'm a software engineering student at The University of Lahore. I work on both sides of an app: the screens people touch, and the servers and databases behind them.
@@ -16,14 +16,6 @@ A fire warning system that combines cameras with physical sensors. A YOLO vision
 A web dashboard records each incident and sends alerts. The main parts are built, and I'm now testing the hardware and the vision model. It's a student prototype, not a replacement for approved fire alarms.
 
 `Python` `YOLO` `Flask` `MySQL` `ESP32-S3` `TinyML`
-
-**The Android app** turns a phone into another fire detector:
-
-- **Checks on the phone:** the same YOLO model runs in the app, so a mounted phone can watch a room.
-- **Fewer false alarms:** one frame isn't enough. The camera must see fire or smoke several times within a few seconds.
-- **Risk score:** combines the camera with live sensor readings, and shows the reasons for the score.
-- **Clear warnings:** a siren, a notification and a spoken message in English or Urdu.
-- **Connected to FireShield:** the app can send its alarm to the server, which alerts the sensor boards too.
 
 ### [Online Quiz System](https://ranaaffanahmed.github.io/online-quiz-system.html)
 
@@ -48,13 +40,20 @@ A web app where teachers write timed quizzes, students take them, and scores are
       <p><code>Java</code> <code>CameraX</code> <code>ML Kit</code> <code>Room</code></p>
     </td>
     <td width="33%" valign="top">
-      <img src="images/app-fireshield.webp" width="100%" alt="FireShield showing its evacuation steps">
-      <h4>FireShield</h4>
+      <img src="images/app-fire-detection.webp" width="100%" alt="The fire detection app showing its evacuation steps">
+      <h4>AI Based Fire and Smoke Detection</h4>
       <p>Finds fire and smoke with the phone's camera, warns people and shows how to leave safely.</p>
       <p><code>Java</code> <code>CameraX</code> <code>ONNX Runtime</code> <code>Firebase</code></p>
     </td>
   </tr>
 </table>
+
+**More about AI Based Fire and Smoke Detection**
+
+- **Works on the phone:** a YOLO model runs inside the app, so a mounted phone can watch a room.
+- **Fewer false alarms:** one frame isn't enough. The camera must see fire or smoke several times within a few seconds.
+- **Risk score:** rates the danger from 0 to 100 and shows the reasons.
+- **Clear warnings:** a siren, a notification and a spoken message in English or Urdu.
 
 ## From my blog
 
