@@ -15,6 +15,11 @@ A fire warning system that combines cameras with physical sensors. A YOLO vision
 
 A web dashboard records each incident and sends alerts. The main parts are built, and I'm now testing the hardware and the vision model. It's a student prototype, not a replacement for approved fire alarms.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/fireshield-iot-dark.svg">
+  <img src="images/fireshield-iot-light.svg" width="100%" alt="FireShield hardware: gas, heat, humidity and flame sensors send readings to an ESP32-S3 board. When the board confirms a fire, it sounds the siren and the web dashboard shows an alert.">
+</picture>
+
 `Python` `YOLO` `Flask` `MySQL` `ESP32-S3` `TinyML`
 
 ### [Online Quiz System](https://ranaaffanahmed.github.io/online-quiz-system.html)
