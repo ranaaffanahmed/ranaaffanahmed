@@ -78,3 +78,7 @@ I write [After the Lab](https://afterthelab.dev), a blog that explains programmi
 ## Work with me
 
 Have an internship or a project in mind? [Message me on LinkedIn](https://www.linkedin.com/in/r-affanahmed/).
+
+---
+
+© 2026 Affan Ahmed. All rights reserved. Please don’t copy the text, pictures or design without asking me first.
