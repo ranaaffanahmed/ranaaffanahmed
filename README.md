@@ -71,9 +71,8 @@ I write [After the Lab](https://afterthelab.dev), a blog that explains programmi
 ## What I use
 
 - **Programming:** C, C++, Python, Java, HTML, CSS, JavaScript
-- **Web pages:** HTML, CSS, JavaScript
-- **Servers and data:** Python, FastAPI, Flask, Laravel, MySQL
-- **Android:** Java, Android Studio
+- **Servers and data:** FastAPI, Flask, Laravel, MySQL
+- **Tools:** VS Code, Android Studio, Google Antigravity
 
 ## Work with me
 
@@ -81,4 +80,4 @@ Have an internship or a project in mind? [Message me on LinkedIn](https://www.li
 
 ---
 
-© 2026 Affan Ahmed. All rights reserved. Please don’t copy the text, pictures or design without asking me first.
+© Affan Ahmed. All rights reserved. Please don’t copy the text, pictures or design without asking me first.
