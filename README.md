@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/banner-three-apps-dark.svg">
-  <img src="images/banner-three-apps-light.svg" width="100%" alt="Affan Ahmed. I build Android apps and web systems. My degree as a commit graph with three project branches: Online Quiz System, My Weather and QuickScan. A flame marks FireShield, my final year project, before graduating in 2027. Below are screens from three Android apps: My Weather, QuickScan and AI Based Fire and Smoke Detection.">
+  <source media="(prefers-color-scheme: dark)" srcset="images/moving-banner-dark.svg">
+  <img src="images/moving-banner-light.svg" width="100%" alt="Affan Ahmed. I build Android apps and web systems. My degree as a commit graph with four project branches: Online Quiz System, AI Based Fire and Smoke Detection, My Weather and QuickScan. A flame marks FireShield, my final year project, before graduating in 2027. Below are screens from three Android apps: My Weather, QuickScan and AI Based Fire and Smoke Detection.">
 </picture>
 
 I'm a software engineering student at The University of Lahore. I work on both sides of an app: the screens people touch, and the servers and databases behind them.
