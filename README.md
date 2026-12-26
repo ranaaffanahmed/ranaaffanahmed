@@ -70,7 +70,7 @@ I write [After the Lab](https://afterthelab.dev), a blog that explains programmi
 
 ## What I use
 
-- **Programming:** C, C++
+- **Programming:** C, C++, Python, Java, HTML, CSS, JavaScript
 - **Web pages:** HTML, CSS, JavaScript
 - **Servers and data:** Python, FastAPI, Laravel, MySQL
 - **Android:** Java, Android Studio
