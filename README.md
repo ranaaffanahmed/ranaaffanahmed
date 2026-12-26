@@ -17,6 +17,16 @@ A web dashboard records each incident and sends alerts. The main parts are built
 
 `Python` `YOLO` `Flask` `MySQL` `ESP32-S3` `TinyML`
 
+**The Android app** turns a phone into another fire detector:
+
+- **Checks on the phone:** the same YOLO model runs in the app, so a mounted phone can watch a room.
+- **Fewer false alarms:** one frame isn't enough. The camera must see fire or smoke several times within a few seconds.
+- **Risk score:** combines the camera with live sensor readings, and shows the reasons for the score.
+- **Clear warnings:** a siren, a notification and a spoken message in English or Urdu.
+- **Connected to FireShield:** the app can send its alarm to the server, which alerts the sensor boards too.
+
+`Java` `CameraX` `ONNX Runtime` `Firebase`
+
 ### [Online Quiz System](https://ranaaffanahmed.github.io/online-quiz-system.html)
 
 A web app where teachers write timed quizzes, students take them, and scores are worked out automatically. Admins, teachers and students each see their own pages, and the correct answers are left out of the quiz page a student opens.
