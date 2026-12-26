@@ -72,7 +72,7 @@ I write [After the Lab](https://afterthelab.dev), a blog that explains programmi
 
 - **Programming:** C, C++, Python, Java, HTML, CSS, JavaScript
 - **Web pages:** HTML, CSS, JavaScript
-- **Servers and data:** Python, FastAPI, Laravel, MySQL
+- **Servers and data:** Python, FastAPI, Flask, Laravel, MySQL
 - **Android:** Java, Android Studio
 
 ## Work with me
